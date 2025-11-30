@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|e:\\(1) pdf\\6th semeaster\\object oriented programming 2\\agricultureproductsmanagement\\agricultureproductsmanagement\\loginfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\loginfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\loginfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\loginfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\employee\\formemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\employee\\formemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\formmanager.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\formmanager.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\usercontrolmanageproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\usercontrolmanageproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\usercontrolmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\usercontrolmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\employee\\formemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\employee\\formemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\usercontrolmanageproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\usercontrolmanageproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\manager\\usercontrolmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\manager\\usercontrolmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\agricultureproductsmanagement\\loginfrom.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFED1237-2F08-4B52-B123-85D063910726}|AgricultureProductsManagement\\AgricultureProductsManagement.csproj|solutionrelative:agricultureproductsmanagement\\loginfrom.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormManager.cs [Design]",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\FormManager.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\FormManager.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\FormManager.cs [Design]",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\FormManager.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T09:33:59.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormManager.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\FormManager.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\FormManager.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\FormManager.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\FormManager.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T14:14:20.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormEmployee.cs [Design]",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Employee\\FormEmployee.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Employee\\FormEmployee.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Employee\\FormEmployee.cs [Design]",
+              "RelativeToolTip": "AgricultureProductsManagement\\Employee\\FormEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T09:33:48.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LogInFrom.cs [Design]",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\LogInFrom.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\LogInFrom.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\LogInFrom.cs [Design]",
+              "RelativeToolTip": "AgricultureProductsManagement\\LogInFrom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T09:31:57.502Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogInFrom.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\LogInFrom.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\LogInFrom.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\LogInFrom.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\LogInFrom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T09:31:59.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormManager.Designer.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\FormManager.Designer.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\FormManager.Designer.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\FormManager.Designer.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\FormManager.Designer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T16:45:34.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserControlManageEmployee.cs [Design]",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs [Design]",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T09:34:11.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Program.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Program.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Program.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T16:58:00.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserControlManageProducts.cs [Design]",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs [Design]",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T09:35:24.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormEmployee.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Employee\\FormEmployee.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Employee\\FormEmployee.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Employee\\FormEmployee.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\Employee\\FormEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:17:38.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserControlManageEmployee.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\UserControlManageEmployee.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwLQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:13:34.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserControlManageProducts.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\Manager\\UserControlManageProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:19:17.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\DataAccess.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\DataAccess.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\DataAccess.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\DataAccess.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T07:01:35.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LogInFrom.Designer.cs",
+              "DocumentMoniker": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\LogInFrom.Designer.cs",
+              "RelativeDocumentMoniker": "AgricultureProductsManagement\\LogInFrom.Designer.cs",
+              "ToolTip": "E:\\(1) PDF\\6th Semeaster\\OBJECT ORIENTED PROGRAMMING 2\\AgricultureProductsManagement\\AgricultureProductsManagement\\LogInFrom.Designer.cs",
+              "RelativeToolTip": "AgricultureProductsManagement\\LogInFrom.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T21:08:25.786Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
